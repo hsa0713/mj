@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">魔戒</string>
+    <string name="error_title">连接失败</string>
+    <string name="error_message">无法连接到服务器，请检查网络后重试</string>
+    <string name="btn_retry">重试</string>
+    <string name="press_again_to_exit">再按一次返回键退出</string>
+</resources>
