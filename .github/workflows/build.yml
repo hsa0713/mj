@@ -1,5 +1,9 @@
 name: Build APK
 
+defaults:
+  run:
+    working-directory: ./WebAppWrapper
+
 on:
   push:
     branches: [ main, master ]
