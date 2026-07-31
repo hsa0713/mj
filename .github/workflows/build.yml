@@ -21,17 +21,17 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      # 锁定Gradle 8.7，避开9.x的废弃语法校验
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: "8.7"
 
       - name: Build Debug APK
-        run: gradle assembleDebug --warning-mode all
+        run: gradle assembleDebug --stacktrace
 
+      # 自动查找所有apk，适配无app目录的项目
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: ./**/*.apk
